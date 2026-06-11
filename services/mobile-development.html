@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Development - MASIX Technologies</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" href="../images/masix-logo.png">
+    <meta name="description" content="Mobile Development services by MASIX Technologies — native and cross-platform apps that scale.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Page-specific small tweaks */
+        .hero-split { display: grid; grid-template-columns: 1fr 420px; gap: 2.5rem; align-items: center; }
+        .hero-split h1 { word-break: keep-all; overflow-wrap: normal; }
+        .hero-split p { overflow-wrap: break-word; }
+        .device-mock { width: 100%; max-width: 380px; height: 680px; border-radius: 28px; background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(155,106,223,0.03)); border: 1px solid rgba(155,106,223,0.06); box-shadow: 0 20px 60px rgba(11,8,20,0.7); display:flex; align-items:center; justify-content:center; }
+        .device-mock .screen { width: 88%; height: 88%; border-radius: 18px; background: linear-gradient(180deg, rgba(20,20,30,1), rgba(35,15,45,1)); display:flex; align-items:center; justify-content:center; color:var(--text-muted); font-weight:600; }
+        .features-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:1rem; }
+        .tech-badges { display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center; justify-content:center; }
+        .tech-badge { padding:8px 12px; background: rgba(255,255,255,0.03); border-radius:10px; border:1px solid rgba(155,106,223,0.06); color:var(--text-light); font-weight:600; }
+        @media (max-width:900px) { .hero-split { grid-template-columns: 1fr; } .hero-split h1 { font-size: clamp(2.3rem, 8vw, 4rem); } .device-mock { height: 360px; max-width: 320px; margin: 0 auto; } }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="header">
+        <div class="logo">MASIX</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../index.html#services">Services</a></li>
+                <li><a href="web-development.html">Web</a></li>
+                <li><a href="ai-integration.html">AI</a></li>
+                <li><a href="mobile-development.html" class="active">Mobile</a></li>
+                <li><a href="../portfolio.html">Portfolio</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <i class="fas fa-search header-icon"></i>
+            <i class="fas fa-phone header-icon"></i>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero" style="padding: 110px 5% 60px;">
+            <div class="hero-split">
+                <div>
+                    <h1>Enterprise Mobile Development</h1>
+                    <p style="font-size:1.15rem; max-width:760px; color:var(--text-muted);">We design and build performant, secure mobile apps — native and cross-platform — with clear product thinking, automated testing and production-grade CI/CD. From MVPs to large-scale consumer apps.</p>
+                    <div style="margin-top:1.6rem; display:flex; gap:1rem; flex-wrap:wrap;">
+                        <a href="../contact.html" class="btn btn-primary">Start a Project</a>
+                        <a href="../portfolio.html" class="btn btn-secondary">See Portfolio</a>
+                    </div>
+                </div>
+                <div class="device-mock" aria-hidden="true">
+                    <div class="screen">App preview</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>What We Build</h2>
+            <div class="features-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>High Performance Apps</h3>
+                    <p>Optimized rendering, low battery usage, and fast startup times.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Security & Compliance</h3>
+                    <p>Data protection, secure auth flows, and industry compliance support.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                    <h3>Backend & Sync</h3>
+                    <p>Realtime sync, robust offline-first strategies, and scalable APIs.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>CI/CD & Monitoring</h3>
+                    <p>Automated pipelines, crash reporting, and performance monitoring.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Key Metrics</h2>
+            <div class="stats-grid">
+                <div class="stat-card" tabindex="0">
+                    <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Projects Delivered</div>
+                </div>
+                <div class="stat-card" tabindex="0">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-card" tabindex="0">
+                    <div class="stat-icon"><i class="fas fa-chart-line"></i></div>
+                    <div class="stat-number" data-target="98">0<span class="stat-suffix">%</span></div>
+                    <div class="stat-label">Success Rate</div>
+                </div>
+                <div class="stat-card" tabindex="0">
+                    <div class="stat-icon"><i class="fas fa-headset"></i></div>
+                    <div class="stat-number" data-target="24">0<span class="stat-suffix">/7</span></div>
+                    <div class="stat-label">Support (hrs)</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Tech & Tooling</h2>
+            <div class="tech-badges">
+                <div class="tech-badge">Swift</div>
+                <div class="tech-badge">Kotlin</div>
+                <div class="tech-badge">React Native</div>
+                <div class="tech-badge">Flutter</div>
+                <div class="tech-badge">Firebase</div>
+                <div class="tech-badge">GraphQL</div>
+                <div class="tech-badge">Fastlane</div>
+            </div>
+        </section>
+
+        <section class="section" style="text-align:center;">
+            <h2>Ready to build?</h2>
+            <p style="color:var(--text-muted); max-width:800px; margin:0 auto 1.5rem;">We pair product strategy with engineering excellence. Tell us about your idea and we'll propose a roadmap and estimate.</p>
+            <a href="../contact.html" class="btn btn-primary">Request a Proposal</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-text">
+                <p>&copy; 2026 MASIX Technologies. A collaboration between <strong>Masicka Tech</strong> and <strong>PantherX Webtech</strong>.</p>
+            </div>
+            <div class="social-links">
+                <a href="https://twitter.com/Masicka62020" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://linkedin.com/in/prince-aijey" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://instagram.com/princeaijey" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://facebook.com/prince.aijey" target="_blank"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/254793587867" class="whatsapp-link" title="WhatsApp: 0793587867">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="../js/common.js"></script>
+</body>
+</html>
