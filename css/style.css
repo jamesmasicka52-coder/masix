@@ -384,9 +384,10 @@ body::after {
 /* Services Grid */
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 2rem;
 }
+
 
 .contact-icons-grid {
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -776,6 +777,44 @@ body::after {
 }
 
 /* Responsive */
+:root {
+    --header-h: 70px;
+}
+
+.header.scrolled { height: 65px; }
+
+@media (max-width: 768px) {
+    :root { --header-h: 70px; }
+}
+
+@media (max-width: 480px) {
+    .section {
+        padding: 60px 4%;
+    }
+    .section h2 {
+        font-size: 2.25rem;
+        margin-bottom: 2.75rem;
+    }
+    .hero {
+        padding: 3.25rem 5% 2.25rem;
+    }
+    .hero p {
+        font-size: 1.05rem;
+        margin-bottom: 2rem;
+        line-height: 1.7;
+    }
+    .btn {
+        padding: 13px 26px;
+        font-size: 1rem;
+    }
+    .service-icon {
+        font-size: 3.4rem;
+    }
+    .service-card {
+        padding: 2rem 1.4rem;
+    }
+}
+
 @media (max-width: 768px) {
     .nav-links {
         display: none;
@@ -805,7 +844,7 @@ body::after {
     .nav-links.mobile-active {
         display: flex;
         position: absolute;
-        top: 70px;
+        top: var(--header-h);
         right: 5%;
         background: rgba(10,10,10,0.95);
         flex-direction: column;
@@ -817,6 +856,7 @@ body::after {
     }
     .nav-links.mobile-active li { margin: 0.5rem 0; }
 }
+
 
 /* Scroll Animations */
 @keyframes fadeInUp {

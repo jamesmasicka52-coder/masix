@@ -164,6 +164,7 @@ function initWhatsApp() {
 function ensureMobileToggle() {
     const header = document.querySelector('.header');
     if (!header) return;
+
     if (header.querySelector('.mobile-toggle')) return; // already added
 
     const btn = document.createElement('button');
@@ -171,15 +172,30 @@ function ensureMobileToggle() {
     btn.setAttribute('aria-label', 'Toggle navigation');
     btn.innerHTML = '<i class="fas fa-bars"></i>';
     btn.addEventListener('click', toggleMobileNav);
-    header.insertBefore(btn, header.querySelector('.header-icons'));
+
+    const headerIcons = header.querySelector('.header-icons');
+    header.insertBefore(btn, headerIcons || header.firstChild);
 }
 
-// Extend initNavigation to ensure toggle exists
+function closeMobileNav() {
+    const nav = document.querySelector('.nav-links');
+    if (nav) nav.classList.remove('mobile-active');
+}
+
+// Extend initNavigation to ensure toggle exists + close on navigation
 const _initNavigation = initNavigation;
 initNavigation = function() {
     _initNavigation();
     ensureMobileToggle();
+
+    // Close mobile menu on nav link click (mobile UX)
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+            closeMobileNav();
+        });
+    });
 };
+
 
 // Modal functionality
 function openModal(modalId) {
